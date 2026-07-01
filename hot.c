@@ -3,6 +3,11 @@
 #include <time.h>
 
 int main() {
+char name[100];
+printf("Who are you? > ");
+scanf("%99s", name);	
+
+printf("Hello, %s!\n", name);
     int heads = 0;
     int tails = 0;
 
